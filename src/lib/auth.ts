@@ -9,6 +9,11 @@ export const auth = betterAuth({
     enabled: true,
     minPasswordLength: 8,
     autoSignIn: false, // after sign up -> go to the login page (assignment rule)
+    baseURL: process.env.BETTER_AUTH_URL,
+    trustedOrigins: [
+      "http://localhost:3000",
+      "https://bazar-dor-self-c1c1.vercel.app",
+    ],
   },
   socialProviders: {
     google: {
